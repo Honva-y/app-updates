@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>兔兔星球 · 安卓版下载</title>
+<meta name="description" content="给孩子的小小放映室。用安卓手机或平板下载兔兔星球，挑好喜欢的动画片，离线慢慢看。">
+<link rel="icon" href="story_mark.webp">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#18374c;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;background:#96c7d9}
+main{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:8vh 14px max(28vh,150px);overflow:hidden;background:url(river_sky.webp) center top/100% 100%}
+.scene{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,780px);height:min(62vh,41vw);min-height:315px;z-index:-1}
+.scene img{position:absolute;bottom:0;width:100%;left:0}
+.scene .city{height:100%}.scene .bridge{height:73.13%}.scene .track{height:15.3%}.scene .garden{height:17%}
+.scene .station{width:45%;left:55%;bottom:8.23%}
+.scene .roof{height:21.43%}.scene .platform{height:12.25%}
+.scene .train{width:63%;height:28.93%;bottom:5.54%;left:13%}
+.scene .tail{transform:scaleX(-1);left:-46.25%;clip-path:inset(0 27% 0 50%)}
+article{width:min(750px,100%);border:28px solid transparent;border-image:url(river_frame.webp) 45 fill stretch;display:flex;align-items:center;justify-content:space-evenly;gap:18px;text-align:center;padding:22px 12px 28px}
+header{display:flex;justify-content:center;align-items:center;gap:15px}
+header img{width:76px;border-radius:24%}
+h1{font:900 clamp(36px,5vw,54px)/1.25 "Songti SC",STSong,serif;letter-spacing:.05em;margin:0}
+p{margin:14px 0 22px;font-size:18px;letter-spacing:.04em}
+a,summary{color:#145559;text-underline-offset:4px}
+#apk{display:inline-flex;gap:12px;align-items:center;justify-content:center;background:#125961 url(story_paper.webp) center/240px;background-blend-mode:soft-light;color:#fffbde;font-weight:bold;font-size:21px;text-decoration:none;padding:11px 32px;border:4px solid #eab259;border-radius:35px 30px 34px 29px;box-shadow:0 4px #88522d;transition:transform .16s}
+#apk:hover{transform:translateY(-2px)}#apk:active{transform:translateY(3px);box-shadow:0 1px #88522d}
+small{display:block;font-size:14px;margin:16px 0 8px}
+details{max-width:340px;margin:auto}summary{cursor:pointer;font-weight:600;padding:6px}
+ol{font-size:15px;text-align:left;margin:6px 0;padding:0 10px 0 28px}
+aside{border-left:2px dashed #dbb479;padding:4px 0 4px 34px}
+aside img{display:block;width:176px;margin:auto;border-radius:8px}strong{display:block;margin:8px 0 4px;font-size:17px}
+aside a{font-size:14px;display:inline-block;padding:6px}
+@media(max-width:680px){
+ main{padding:54px 10px 180px;background-size:auto 100%}
+ article{max-width:398px;flex-direction:column;border-width:22px;padding:15px 0 18px;gap:10px}
+ header img{width:56px}header{gap:10px}h1{font-size:clamp(27px,9vw,36px)}
+ p{font-size:15px;margin:12px 0 16px}
+ aside{border:0;border-top:2px dashed #dbb479;padding:14px 0 0;display:grid;grid-template-columns:auto auto;align-items:center;column-gap:10px}
+ aside img{grid-row:span 2;width:124px}strong{align-self:end;font-size:15px}aside a{align-self:start}
+ .scene{left:42%}.scene .train{left:22%}.scene .tail{left:-37.25%}
+}
+@media(max-width:350px){aside img{width:105px}#apk{padding:10px 18px}small{font-size:12px}}
+@media(max-height:550px) and (min-width:681px){main{padding-top:16px;padding-bottom:105px}article{padding:4px 8px 8px}header img{width:54px}p{margin:6px 0 12px}}
+</style>
+<main>
+<div class="scene" aria-hidden="true">
+<img class="city" src="river_city.webp" alt=""><img class="bridge" src="river_bridge.webp" alt="">
+<img class="track" src="river_track.webp" alt=""><img class="station roof" src="river_roof.webp" alt="">
+<img class="train" src="river_train.webp" alt=""><img class="train tail" src="river_train.webp" alt="">
+<img class="station platform" src="river_platform.webp" alt=""><img class="garden" src="river_garden.webp" alt="">
+</div>
+<article>
+<section>
+<header><img src="story_mark.webp" alt=""><h1>兔兔星球</h1></header>
+<p>家长挑好片，孩子点一点就能看</p>
+<a id="apk" href="https://github.com/Honva-y/app-updates/releases/download/sprout-play-v0.2.0/SproutPlay-0.2.0.apk">
+<svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l-.2 14M5 10l6.8 6.7 7-7M2 19l.3 4 19.4-.2.2-4"/></svg>下载安卓版</a>
+<small><span id="version">v0.2.0 · 8.0 MB</span> · Android 8.1 及以上</small>
+<details><summary>第一次怎么安装？</summary>
+<ol><li>用安卓手机或平板的浏览器打开本页，点「下载安卓版」。</li><li>打开下载的 APK 文件。如果系统询问，请核对来源，允许该浏览器安装后点「安装」。</li><li>以后在「家长设置 → 应用更新」里升级。</li></ol>
+</details>
+</section>
+<aside><img src="tutu.png" alt="兔兔星球下载页二维码"><strong>用平板扫码下载</strong><a href="tutu.png" download="兔兔星球.png">保存二维码</a></aside>
+</article>
+</main>
+<script>
+(async()=>{
+ const data = str => Uint8Array.from(atob(str), c=>c.charCodeAt(0));
+ const key = await crypto.subtle.importKey('spki',data('MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAvsQ1w/Koji6FNuVGd2C0vwvliurZAoZajehK2o0pR3l5nP/5kX/j3xld5n8R7pteK4cPqeuf7MUmZe6GaBjnS9IMqM1f5TuKswCk8p+Wi1S91hkXVXlFabW6P5u+i5uDe8keNUOOOoyHzhoWtBwsWUIimghzcFelEIIQ8bi2MYkOftsORy1mbF09xhD6s2dldC/KF5g6OKyRWhENPPkhlCjdCqZQV6SsrFSwjYky2DzAF2Bpf6O+YMoFgt5j5NngIDmAg0efswZX2fiSzk+G88hV96bXnf24K83Q6MorbFAQ6tlR0Q+/lXqggWkFLmsHX7tXj+B6dWEqQb3oFXn/zU4FT2n7Y8ZVsV6N8akva5KzfvdIm/A3uCo+t/Niv21SYOm2BY85eu/M1f83yYY64yEslDunEtACpmXAnKwozQkw6ociY+ntdJ/vbEZ8HkTaQMxDs6/XQgu+q2CQdpwcYvqVz6JC439AJhawn3uB4DdJ2i3NB3mGna4qK5DWwjIHAgMBAAE='),{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
+ const response = await fetch('https://raw.githubusercontent.com/Honva-y/app-updates/main/SproutPlay/latest.json',{cache:'no-store'});
+ const {signature,payload}=await response.json();
+ if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,data(signature),data(payload))) throw Error('签名无效');
+ const {code,version,bytes}=JSON.parse(new TextDecoder().decode(data(payload)));
+ if(code<2 || !/^\d+\.\d+\.\d+$/.test(version)) throw Error('版本无效');
+ document.getElementById('apk').href='https://github.com/Honva-y/app-updates/releases/download/sprout-play-v'+version+'/SproutPlay-'+version+'.apk';
+ document.getElementById('version').textContent='v'+version+' · '+(bytes/1048576).toFixed(1)+' MB';
+})().catch(()=>document.getElementById('version').prepend('备用版本 '));
+</script>
+</html>
