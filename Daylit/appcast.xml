@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <title>朝夕 Daylit</title>
   <sparkle:bundleIdentifier>local.calendarwidget</sparkle:bundleIdentifier>
   <item>
-    <title>朝夕 1.4.1</title>
-    <pubDate>Mon, 28 Dec 2026 02:17:32 GMT</pubDate>
-    <sparkle:version>20261228101721</sparkle:version>
-    <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+    <title>朝夕 1.4.2</title>
+    <pubDate>Mon, 28 Dec 2026 13:55:41 GMT</pubDate>
+    <sparkle:version>20261228215529</sparkle:version>
+    <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-    <description sparkle:format="plain-text">菜单栏左键展开或收起月历，右键打开设置。点击外部自动收起，弹窗独立翻月，不影响桌面日历。</description>
-    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/daylit-v1.4.1/Daylit-1.4.1.zip" length="2070663" type="application/octet-stream" sparkle:edSignature="6GNGstOo5ZdZb3/nBLMW++FfcM760hG8w6/SHqG7U9YOWKRK36rzzqZRbUQwVx5Dawh7A5+DRocuX+K8PyNhDQ=="></enclosure>
+    <description sparkle:format="plain-text">展开菜单栏日历后，按 ← 查看上个月，按 → 查看下个月，按 Esc 收起。无需先点击日历，翻月不会改变桌面日历。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/daylit-v1.4.2/Daylit-1.4.2.zip" length="2073659" type="application/octet-stream" sparkle:edSignature="OTmxL6uKMDO4Y0QjLHz0hLzx/Jcei25uJkwq+cYH2dVbwggayXRWM1cS9iqVosGgQ6UPzyclE04e0er/9/LBDQ=="></enclosure>
   </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LsoiZ1Kq1pRt8pMu5bO4rcoSNG5u4kIQuAXFlZQhN38lV/qYAiD7j/FbCo85ZEoD2dJYgsGrxx284B39iJ+IAA==
-length: 1282
+edSignature: NCUIw1imzxjnaAdiFw/Hd3CfQvOycwTb3ZvWserm2pTXoRqPiodoMrgnljg/0zkN3kusldvXjoL5oZruYyJhBw==
+length: 1303
 -->
