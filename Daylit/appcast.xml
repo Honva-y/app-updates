@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <title>朝夕 Daylit</title>
   <sparkle:bundleIdentifier>local.calendarwidget</sparkle:bundleIdentifier>
   <item>
-    <title>朝夕 1.4.0</title>
-    <pubDate>Mon, 28 Dec 2026 01:39:14 GMT</pubDate>
-    <sparkle:version>20261228093901</sparkle:version>
-    <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+    <title>朝夕 1.4.1</title>
+    <pubDate>Mon, 28 Dec 2026 02:17:32 GMT</pubDate>
+    <sparkle:version>20261228101721</sparkle:version>
+    <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-    <description sparkle:format="plain-text">朝夕新增在线更新。支持菜单栏检查更新、每日自动检查、查看更新说明和确认后安装重启。旧版用户请先手动安装本版。支持 macOS 14 及以上，兼容 Apple 芯片和 Intel。</description>
-    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/daylit-v1.4.0/Daylit-1.4.0.zip" length="2065785" type="application/octet-stream" sparkle:edSignature="UMjEJQ6GRAbn17S95h0+aRy65cS7tVXfXafIA3VcVeArFq9/8dnVrsJ0EPefJk2moX3/g62Wj8cPmBvtwtiIAg=="></enclosure>
+    <description sparkle:format="plain-text">菜单栏左键展开或收起月历，右键打开设置。点击外部自动收起，弹窗独立翻月，不影响桌面日历。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/daylit-v1.4.1/Daylit-1.4.1.zip" length="2070663" type="application/octet-stream" sparkle:edSignature="6GNGstOo5ZdZb3/nBLMW++FfcM760hG8w6/SHqG7U9YOWKRK36rzzqZRbUQwVx5Dawh7A5+DRocuX+K8PyNhDQ=="></enclosure>
   </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7HIxHDYRV4qr599Vl9Gghua1MO+13tdBBhFOBCoTf5aJAte58eF6BeHqXYzDoMfjVAQrMHd+Yj8taZ1iz1t3Ag==
-length: 1371
+edSignature: LsoiZ1Kq1pRt8pMu5bO4rcoSNG5u4kIQuAXFlZQhN38lV/qYAiD7j/FbCo85ZEoD2dJYgsGrxx284B39iJ+IAA==
+length: 1282
 -->
