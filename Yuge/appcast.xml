@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <sparkle:bundleIdentifier>com.cleaner.app</sparkle:bundleIdentifier>
   <item>
     <title>Yuge 0.2.1</title>
-    <pubDate>Tue, 29 Dec 2026 06:24:42 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 06:27:53 GMT</pubDate>
     <sparkle:version>5</sparkle:version>
     <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
     <description sparkle:format="plain-text">新增应用内检查更新和每日自动检查，安装前由你确认。</description>
-    <enclosure url="https://github.com/Honva-y/cleaner/releases/download/v0.2.1/Yuge-0.2.1.zip" length="3423546" type="application/octet-stream" sparkle:edSignature="he8ThydxU+HiWsSKuVKlVdSC3DliLSxxAjbVjM4uST8dL/lsYnZgNRPwPLV5jNu6vUiTJeKTJ+j6AoyJcvnXDg=="></enclosure>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/yuge-v0.2.1/Yuge-0.2.1.zip" length="3423546" type="application/octet-stream" sparkle:edSignature="he8ThydxU+HiWsSKuVKlVdSC3DliLSxxAjbVjM4uST8dL/lsYnZgNRPwPLV5jNu6vUiTJeKTJ+j6AoyJcvnXDg=="></enclosure>
   </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GxNLoc62zd8djKwvgyN8p3K6FNsI733X+CQInnXP9kEYANsoeP8xYHAseLnS6qLFKBljrYsj4mcr7ULC8J0lDg==
-length: 1183
+edSignature: fTO52mITcUwLLLovNxJQhP5aNvlar4Xq/svy0sVTY+h/7zYjdhyGOS0R7iHfp/nTwyz52VK7kYCb245NgBYWCg==
+length: 1192
 -->
