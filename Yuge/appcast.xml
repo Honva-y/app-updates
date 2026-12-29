@@ -5,16 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <title>Yuge</title>
   <sparkle:bundleIdentifier>com.cleaner.app</sparkle:bundleIdentifier>
   <item>
-    <title>Yuge 0.2.1</title>
-    <pubDate>Tue, 29 Dec 2026 06:27:53 GMT</pubDate>
-    <sparkle:version>5</sparkle:version>
-    <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+    <title>Yuge 0.2.3</title>
+    <pubDate>Tue, 29 Dec 2026 08:21:40 GMT</pubDate>
+    <sparkle:version>7</sparkle:version>
+    <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-    <description sparkle:format="plain-text">新增应用内检查更新和每日自动检查，安装前由你确认。</description>
-    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/yuge-v0.2.1/Yuge-0.2.1.zip" length="3423546" type="application/octet-stream" sparkle:edSignature="he8ThydxU+HiWsSKuVKlVdSC3DliLSxxAjbVjM4uST8dL/lsYnZgNRPwPLV5jNu6vUiTJeKTJ+j6AoyJcvnXDg=="></enclosure>
+    <description sparkle:format="plain-text">余格 0.2.3 更新了空间概览和分类清理界面。
+
+- 点击左上角余格图标即可收起或展开侧栏。收起后仍可通过图标切换页面。
+- 分类清理改为双列卡片，鼠标悬停时只有图标轻微上浮。
+- 磁盘空间分析采用分组卡片，保留容量环和各卷用量。
+- 应用卸载页调整了全选、搜索、排序和卸载按钮，方便区分单项和批量操作。
+
+支持 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。使用 0.2.1 的用户可在「余格」菜单中选择「检查更新…」。更早版本请下载 DMG 手动安装。安装包未经 Apple 公证。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/yuge-v0.2.3/Yuge-0.2.3.zip" length="3500330" type="application/octet-stream" sparkle:edSignature="iBurHds2Rq3WOWPiiBPEb5AwetMiSiwERncZgGUZsBs/Ntb+BbDX7iwPRLfSnLj8xeLKZ/YB5P3zYk7z0LN5DA=="></enclosure>
   </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fTO52mITcUwLLLovNxJQhP5aNvlar4Xq/svy0sVTY+h/7zYjdhyGOS0R7iHfp/nTwyz52VK7kYCb245NgBYWCg==
-length: 1192
+edSignature: USiTfnVtyzTkxpZ8Uhq2JVs2S7BTCgee4Ghvo6jvo3Y70rEnJV9bq6oZ3QKFitMc5FmejtEgquElHdr/qdgfBw==
+length: 1754
 -->
