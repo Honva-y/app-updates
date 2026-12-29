@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+  <title>Moki</title>
+  <sparkle:bundleIdentifier>local.stackchan.focusbar</sparkle:bundleIdentifier>
+  <item>
+    <title>Moki 0.1.2</title>
+    <pubDate>Tue, 29 Dec 2026 08:59:51 GMT</pubDate>
+    <sparkle:version>202612291658</sparkle:version>
+    <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <description sparkle:format="plain-text">Moki 0.1.2
+
+- 在「更多」中检查更新，支持每天自动检查，安装前会提示确认。
+- 新增醒狮迎春套装和金龙贺岁表演，优化衣柜、商店、搭配和转身时的饰品效果。
+- 优化离座后的久坐提醒，支持自定义站立办公时长。
+
+macOS 14 或更高版本。0.1.1 用户需要手动安装一次 0.1.2，之后可在应用内更新。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/moki-v0.1.2/Moki-0.1.2.zip" length="106258389" type="application/octet-stream" sparkle:edSignature="ZLQ44fmqAtYcm9sVKOH8jv+Hfg8FuxgE63fsdR5L42ND1eGNyL4JwsauzL2fTthjsUsKA0XfQUe5A/60SzqpDw=="></enclosure>
+  </item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: KLtef9CG6stWXeSxbf7OuGGddShRgUgbjWh4ews7FgkKLxn79ZTKHhX/l/YricodJkBrFvavprtC2ieIRH9cAA==
+length: 1527
+-->
