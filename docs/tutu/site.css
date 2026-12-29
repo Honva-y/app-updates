@@ -1,10 +1,12 @@
 *{box-sizing:border-box}
 html{scroll-padding-top:20px}
 body{margin:0;color:#18374c;background:#fff9eb;font:17px/1.85 "PingFang SC","Microsoft YaHei",sans-serif}
-a{color:#126364;text-underline-offset:5px}
+a{color:#106363;text-decoration:none}
+a:hover,article a:hover{color:#954618}
+a:focus-visible,summary:focus-visible{outline:2px solid #126364;outline-offset:4px}
+.read a:not(.button){font-weight:600}
 nav,footer{background:#fff9eb;color:#18374c;display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,40px);padding:16px;flex-wrap:wrap;font-size:15px}
 nav a{text-decoration:none;font-weight:650}
-nav a:hover{text-decoration:underline}
 .read{width:min(1060px,90%);margin:auto;padding:clamp(36px,6vw,84px) 0}
 .read h1,.read h2,.read h3{line-height:1.4;letter-spacing:.015em;text-wrap:balance}
 .read h1{font-size:clamp(30px,5vw,48px)}
@@ -14,7 +16,7 @@ nav a:hover{text-decoration:underline}
 .read .feature{display:grid;grid-template-columns:1fr 1.4fr;gap:6%;align-items:center;margin-bottom:clamp(44px,8vw,96px)}
 .feature:nth-child(even){grid-template-columns:1.4fr 1fr}
 .feature:nth-child(even) div{order:1}
-.read details{margin:0;border-bottom:1px solid #decfb3;max-width:none;padding:12px 0}
+.read details{margin:0;max-width:none;padding:12px 0}
 .read summary{padding:6px 0;cursor:pointer;color:#145559;font-weight:bold}
 .copy{max-width:770px;padding-top:40px}
 .copy h2{font-size:24px;margin-top:40px}
@@ -22,5 +24,27 @@ nav a:hover{text-decoration:underline}
 .copy li{margin-block:12px}
 .copy code,.read code{overflow-wrap:anywhere;font-size:14px}
 .copy .button{display:inline-block;padding:12px 26px;background:#125961;color:white;border-radius:36px;text-decoration:none}
-footer{border-top:1px solid #decfb3}
+footer{background:#f6efde}
 @media(max-width:720px){.read .feature{display:flex;flex-direction:column;align-items:stretch;gap:22px}.feature:nth-child(even) div{order:0}nav,footer{font-size:14px;gap:10px 16px}.read p{font-size:16px}}
+
+.faq{text-align:left}
+.faq h2{margin-bottom:clamp(24px,3vw,36px)}
+.faq dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 7%;margin:0}
+.faq dt{font-size:19px;font-weight:650;line-height:1.5}
+.faq dd{margin:8px 0 0;color:#405765;line-height:1.85;text-wrap:pretty}
+.faq dd a{display:inline-block;white-space:nowrap}
+.home-footer{
+  padding:24px max(5%,calc((100% - 1060px)/2));
+  justify-content:flex-start;gap:8px 28px
+}
+.home-footer a{display:flex;align-items:center;min-height:44px}
+.home-footer small{margin:0 0 0 auto;color:#59675f;font-size:14px}
+@media(max-width:850px){
+  .home-footer small{width:100%;margin:0}
+}
+@media(max-width:720px){
+  .faq dl{grid-template-columns:1fr;gap:26px}
+  .faq dt{font-size:18px}
+  .home-footer{display:grid;grid-template-columns:repeat(2,1fr);gap:0 16px}
+  .home-footer small{grid-column:1/-1;margin-top:10px}
+}

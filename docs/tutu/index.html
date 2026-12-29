@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="site.css"><link rel="alternate" hreflang="zh-CN" href="https://honva-y.github.io/app-updates/tutu/"><link rel="alternate" hreflang="en" href="https://honva-y.github.io/app-updates/tutu/en.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "兔兔星球", "alternateName": "Sprout Play", "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.1+", "url": "https://honva-y.github.io/app-updates/tutu/", "image": "https://honva-y.github.io/app-updates/tutu/story_mark.webp", "screenshot": "https://honva-y.github.io/app-updates/tutu/home.webp", "downloadUrl": "https://honva-y.github.io/app-updates/tutu/#apk", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}, "inLanguage": "zh-CN", "featureList": ["家长审核本地片单", "离线播放", "分时段观看", "多宝宝档案", "观看距离提醒"]}</script><link rel="icon" href="story_mark.webp">
 <style>
 *{box-sizing:border-box}
-body{margin:0;color:#18374c;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;background:#96c7d9}
+body{margin:0;color:#18374c;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;background:#fff9eb}
 main{position:relative;isolation:isolate;min-height:calc(100svh - 60px);display:grid;place-items:center;padding:8vh 14px max(28vh,150px);overflow:hidden;background:url(river_sky.webp) center top/100% 100%}
 .scene{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,780px);height:min(62vh,41vw);min-height:315px;z-index:-1}
 .scene img{position:absolute;bottom:0;width:100%;left:0}
@@ -27,11 +27,11 @@ header{display:flex;justify-content:center;align-items:center;gap:15px}
 header img{width:76px;border-radius:24%}
 h1{font:900 clamp(36px,5vw,54px)/1.25 "Songti SC",STSong,serif;letter-spacing:.05em;margin:0}
 p{margin:14px 0 22px;font-size:18px;letter-spacing:.04em}
-a,summary{color:#145559;text-underline-offset:4px}
+article a,article summary{color:#145559}
 #apk{display:inline-flex;gap:12px;align-items:center;justify-content:center;background:#125961 url(story_paper.webp) center/240px;background-blend-mode:soft-light;color:#fffbde;font-weight:bold;font-size:21px;text-decoration:none;padding:11px 32px;border:4px solid #eab259;border-radius:35px 30px 34px 29px;box-shadow:0 4px #88522d;transition:transform .16s}
 #apk:hover{transform:translateY(-2px)}#apk:active{transform:translateY(3px);box-shadow:0 1px #88522d}
 small{display:block;font-size:14px;margin:16px 0 8px}
-details{max-width:340px;margin:auto}summary{cursor:pointer;font-weight:600;padding:6px}
+article details{max-width:340px;margin:auto}article summary{cursor:pointer;font-weight:600;padding:6px}
 ol{font-size:15px;text-align:left;margin:6px 0;padding:0 10px 0 28px}
 aside{border-left:2px dashed #dbb479;padding:4px 0 4px 34px}
 aside img{display:block;width:176px;margin:auto;border-radius:8px}strong{display:block;margin:8px 0 4px;font-size:17px}
@@ -74,12 +74,35 @@ aside a{font-size:14px;display:inline-block;padding:6px}
 <section class="feature"><div><h2>把闲置平板变成孩子的小影院</h2><p>先把可以离线播放的动画片放到手机或平板里。家长挑好并上架，孩子点封面就能看。没有广告、短视频推荐流或账号登录，也不内置片源。</p><a href="guide.html">从一个文件夹开始 →</a></div><img loading="lazy" src="home.webp" alt="春日高铁主题的儿童首页，六张动画片示例封面"></section>
 <section class="feature"><div><h2>说好看两集，就看两集</h2><p>给本轮设集数，给全天设上限。工作日和周末可以分开安排。还可选开距离保护，孩子靠得太近时暂停播放。</p><a href="guide.html#limits">查看观看规则 →</a></div><img loading="lazy" src="limits.webp" alt="家长设置里的本轮集数、观看时段和距离保护"></section>
 <section class="feature"><div><h2>一台平板，各看各的</h2><p>为每个孩子建立独立片单。打开最近 7 天或 30 天的报告，看看每天看了多久，喜欢哪些系列。记录保存在本机。</p><a href="privacy.html">了解相机与数据使用 →</a></div><img loading="lazy" src="report.webp" alt="观看报告示例，展示每日使用时长"></section>
-<section class="copy" style="margin:auto"><h2>家长常问</h2>
-<details open><summary>没有网络也能看吗？</summary><p>可以。先准备好本地视频，推荐 MP4（H.264 视频、AAC 音频）。无法直接播放视频平台的加密缓存。检查和下载更新需要联网。</p></details>
-<details><summary>能锁住整台平板吗？</summary><p>家长验证保护应用内设置。播放锁可减少误触，无法阻止孩子离开应用。需要锁定设备时，请使用系统的应用固定或儿童模式。</p></details>
-<details><summary>和 Kodi、VLC 怎么选？</summary><p>如果主要需求是让孩子自己从家长确认的片单里选片，并控制时间，可以试试兔兔星球。<a href="compare.html">按使用场景比较三款播放器</a>。</p></details>
-<details><summary>为什么安装时会提示风险？</summary><p>这里提供官网 APK。系统可能询问是否允许从浏览器安装。若出现病毒、恶意软件或禁止安装提示，请停止安装并保留提示文字。<a href="guide.html#install">查看核对步骤</a>。</p></details>
-</section></div><footer><a href="./#apk">下载安卓版</a><a href="guide.html#install">安装与更新</a><a href="privacy.html">隐私说明</a><a href="https://github.com/Honva-y/app-updates/issues">公开反馈（请勿贴个人资料）</a></footer>
+<section class="faq" aria-labelledby="questions">
+  <h2 id="questions">家长常问</h2>
+  <dl>
+    <div>
+      <dt>出门没网，孩子还能看吗？</dt>
+      <dd>可以。出发前把视频存到平板里，开飞行模式试播一集就好。推荐用 MP4 文件，视频平台的加密缓存无法直接播放。</dd>
+    </div>
+    <div>
+      <dt>孩子能切到其他应用吗？</dt>
+      <dd>可以。播放锁只能减少误触。想让孩子留在播放器里，可以试试平板自带的应用固定或儿童模式。</dd>
+    </div>
+    <div>
+      <dt>兔兔星球、Kodi 和 VLC 怎么选？</dt>
+      <dd>想让孩子在你选好的片单里自己挑，可以用兔兔星球。整理家庭影音库可以试试 Kodi，播放多种格式的文件可以试试 VLC。<a href="compare.html">看看具体区别</a></dd>
+    </div>
+    <div>
+      <dt>安装时看到风险提示怎么办？</dt>
+      <dd>系统询问是否允许浏览器安装时，先核对下载来源。如果提示有病毒、恶意软件或禁止安装，请停止安装。<a href="guide.html#install">查看核对步骤</a></dd>
+    </div>
+  </dl>
+</section>
+</div>
+<footer class="home-footer">
+  <a href="#apk">下载安卓版</a>
+  <a href="guide.html#install">安装与更新</a>
+  <a href="privacy.html">隐私说明</a>
+  <a href="https://github.com/Honva-y/app-updates/issues">公开反馈</a>
+  <small>反馈时请勿附上孩子的个人信息</small>
+</footer>
 <script>
 (async()=>{
  const data = str => Uint8Array.from(atob(str), c=>c.charCodeAt(0));
