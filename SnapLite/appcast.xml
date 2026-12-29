@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+  <title>SnapLite</title>
+  <sparkle:bundleIdentifier>com.honva.snaplite</sparkle:bundleIdentifier>
+  <item>
+    <title>SnapLite 0.1.2</title>
+    <pubDate>Tue, 29 Dec 2026 10:04:15 GMT</pubDate>
+    <sparkle:version>3</sparkle:version>
+    <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <description sparkle:format="plain-text">- 按 V 编辑标注，按 N 连续编号，按 ⇧⌘Z 重做。
+- 矩形、箭头和画笔可用滚轮调节线宽。
+- 框选后按 O 在本机识别文字，支持校对后复制。
+- 同一安装包支持 Apple 芯片和 Intel Mac，系统要求 macOS 14 或更高版本。
+- 新增菜单栏「检查更新」。从旧版本升级需手动安装本版。
+
+下载 SnapLite-0.1.2.zip，解压后将 SnapLite.app 拖到「应用程序」。应用使用本地开发证书签名，未经 Apple 公证。如系统拦截，请确认下载来源后在「系统设置 → 隐私与安全性」中选择「仍要打开」。首次截图需授予屏幕录制权限。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/snaplite-v0.1.2/SnapLite-0.1.2.zip" length="1716450" type="application/octet-stream" sparkle:edSignature="m06dfXPekVY9YG6u/FM4qiIkD42q4zdiInhTiPt/zKWDYgeMxorvHEvpPjbVrJtJhzaPvqINm+oRYTQT7d0XCg=="></enclosure>
+  </item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: zYmOvFCCHNVakKd55vCNWi3dTCXmYtcuPUtYwwCdq60k7IMI7mRk0shQSN38eqEIEFBKphEI+IBrojIS6Nq3AQ==
+length: 1797
+-->
