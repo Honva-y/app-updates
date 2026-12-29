@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <title>朝夕 Daylit</title>
   <sparkle:bundleIdentifier>local.calendarwidget</sparkle:bundleIdentifier>
   <item>
-    <title>朝夕 1.4.2</title>
-    <pubDate>Mon, 28 Dec 2026 13:55:41 GMT</pubDate>
-    <sparkle:version>20261228215529</sparkle:version>
-    <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+    <title>朝夕 1.4.3</title>
+    <pubDate>Tue, 29 Dec 2026 06:51:50 GMT</pubDate>
+    <sparkle:version>20261229145134</sparkle:version>
+    <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-    <description sparkle:format="plain-text">展开菜单栏日历后，按 ← 查看上个月，按 → 查看下个月，按 Esc 收起。无需先点击日历，翻月不会改变桌面日历。</description>
-    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/daylit-v1.4.2/Daylit-1.4.2.zip" length="2073659" type="application/octet-stream" sparkle:edSignature="OTmxL6uKMDO4Y0QjLHz0hLzx/Jcei25uJkwq+cYH2dVbwggayXRWM1cS9iqVosGgQ6UPzyclE04e0er/9/LBDQ=="></enclosure>
+    <description sparkle:format="plain-text">修复在线升级后通知中心小组件翻月时持续闪烁的问题。扩大通知中心、菜单栏和桌面日历的左右翻页点击区域。切换到其他月份时，「今」会变为橙色，回到本月后恢复默认颜色。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/daylit-v1.4.3/Daylit-1.4.3.zip" length="2082112" type="application/octet-stream" sparkle:edSignature="Oaqia37hU9Lfh/sprx7FHQq2VALZxUmt74wxyFHlbrhHglBOqKJ1jPsiGc5w9VmiNWD7lR+C3bdhMMPyney2CQ=="></enclosure>
   </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NCUIw1imzxjnaAdiFw/Hd3CfQvOycwTb3ZvWserm2pTXoRqPiodoMrgnljg/0zkN3kusldvXjoL5oZruYyJhBw==
-length: 1303
+edSignature: mf/VFJA+wz+6XL5p5rjQI5tJtnvFVT35FPmbVdWl4BxQISk3czBFxJSbVsFvuXFvIingIEkRehGlI1MjTth3DQ==
+length: 1390
 -->
