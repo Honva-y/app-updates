@@ -10,99 +10,104 @@
 <meta property="og:url" content="https://honva-y.github.io/app-updates/tutu/">
 <meta property="og:image" content="https://honva-y.github.io/app-updates/tutu/home.webp">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="site.css"><link rel="alternate" hreflang="zh-CN" href="https://honva-y.github.io/app-updates/tutu/"><link rel="alternate" hreflang="en" href="https://honva-y.github.io/app-updates/tutu/en.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "兔兔星球", "alternateName": "Sprout Play", "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.1+", "url": "https://honva-y.github.io/app-updates/tutu/", "image": "https://honva-y.github.io/app-updates/tutu/story_mark.webp", "screenshot": "https://honva-y.github.io/app-updates/tutu/home.webp", "downloadUrl": "https://honva-y.github.io/app-updates/tutu/#apk", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}, "inLanguage": "zh-CN", "featureList": ["家长审核本地片单", "离线播放", "分时段观看", "多宝宝档案", "观看距离提醒"]}</script><link rel="icon" href="story_mark.webp">
+<link rel="alternate" hreflang="zh-CN" href="https://honva-y.github.io/app-updates/tutu/"><link rel="alternate" hreflang="en" href="https://honva-y.github.io/app-updates/tutu/en.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "兔兔星球", "alternateName": "Sprout Play", "applicationCategory": "MultimediaApplication", "operatingSystem": "Android 8.1+", "url": "https://honva-y.github.io/app-updates/tutu/", "image": "https://honva-y.github.io/app-updates/tutu/story_mark.webp", "screenshot": "https://honva-y.github.io/app-updates/tutu/home.webp", "downloadUrl": "https://honva-y.github.io/app-updates/tutu/#apk", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}, "inLanguage": "zh-CN", "featureList": ["家长审核本地片单", "离线播放", "分时段观看", "多宝宝档案", "观看距离提醒"]}</script><link rel="icon" href="story_mark.webp">
 <style>
+:root{--ink:#1b3a47;--peach:#ffe2c5;--accent:#e67443;--cream:#fffaef;--muted-ink:#50636a}
 *{box-sizing:border-box}
-body{margin:0;color:#18374c;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;background:#fff9eb}
-main{position:relative;isolation:isolate;min-height:calc(100svh - 60px);display:grid;place-items:center;padding:8vh 14px max(28vh,150px);overflow:hidden;background:url(river_sky.webp) center top/100% 100%}
-.scene{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,780px);height:min(62vh,41vw);min-height:315px;z-index:-1}
-.scene img{position:absolute;bottom:0;width:100%;left:0}
-.scene .city{height:100%}.scene .bridge{height:73.13%}.scene .track{height:15.3%}.scene .garden{height:17%}
-.scene .station{width:45%;left:55%;bottom:8.23%}
-.scene .roof{height:21.43%}.scene .platform{height:12.25%}
-.scene .train{width:63%;height:28.93%;bottom:5.54%;left:13%}
-.scene .tail{transform:scaleX(-1);left:-16.62%;clip-path:inset(0 27% 0 49%)}
-article{width:min(750px,100%);border:28px solid transparent;border-image:url(river_frame.webp) 45 fill stretch;display:flex;align-items:center;justify-content:space-evenly;gap:18px;text-align:center;padding:22px 12px 28px}
-header{display:flex;justify-content:center;align-items:center;gap:15px}
-header img{width:76px;border-radius:24%}
-h1{font:900 clamp(36px,5vw,54px)/1.25 "Songti SC",STSong,serif;letter-spacing:.05em;margin:0}
-p{margin:14px 0 22px;font-size:18px;letter-spacing:.04em}
-article a,article summary{color:#145559}
-#apk{display:inline-flex;gap:12px;align-items:center;justify-content:center;background:#125961 url(story_paper.webp) center/240px;background-blend-mode:soft-light;color:#fffbde;font-weight:bold;font-size:21px;text-decoration:none;padding:11px 32px;border:4px solid #eab259;border-radius:35px 30px 34px 29px;box-shadow:0 4px #88522d;transition:transform .16s}
-#apk:hover{transform:translateY(-2px)}#apk:active{transform:translateY(3px);box-shadow:0 1px #88522d}
-small{display:block;font-size:14px;margin:16px 0 8px}
-article details{max-width:340px;margin:auto}article summary{cursor:pointer;font-weight:600;padding:6px}
-ol{font-size:15px;text-align:left;margin:6px 0;padding:0 10px 0 28px}
-aside{border-left:2px dashed #dbb479;padding:4px 0 4px 34px}
-aside img{display:block;width:176px;margin:auto;border-radius:8px}strong{display:block;margin:8px 0 4px;font-size:17px}
-aside a{font-size:14px;display:inline-block;padding:6px}
-@media(max-width:680px){
- main{padding:54px 10px 180px;background-size:auto 100%}
- article{max-width:398px;flex-direction:column;border-width:22px;padding:15px 0 18px;gap:10px}
- header img{width:56px}header{gap:10px}h1{font-size:clamp(27px,9vw,36px)}
- p{font-size:15px;margin:12px 0 16px}
- aside{border:0;border-top:2px dashed #dbb479;padding:14px 0 0;display:grid;grid-template-columns:auto auto;align-items:center;column-gap:10px}
- aside img{grid-row:span 2;width:124px}strong{align-self:end;font-size:15px}aside a{align-self:start}
- .scene{left:42%}.scene .train{left:22%}.scene .tail{left:-7.62%}
+body{margin:0;font-family:"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}
+a{color:inherit;text-decoration:none}
+.sky{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 95% 90%,#d6c3d5 0,transparent 41%),radial-gradient(ellipse at 2% 80%,#ffc492,transparent 42%),linear-gradient(120deg,#ffecd4,var(--peach) 72%);padding:0 5% 6%;border-radius:0}
+nav,footer,.brand,.menu,.cta{display:flex;align-items:center}
+nav,footer{justify-content:space-between}
+nav{max-width:1150px;margin:auto;padding:clamp(16px,2vw,32px) 0;position:relative;z-index:2}
+.brand{font-weight:750;gap:9px;font-size:clamp(17px,1.65vw,24px);letter-spacing:1px}
+.brand img{width:clamp(32px,3vw,44px);border-radius:31%}
+.menu{gap:clamp(16px,3vw,48px);font-size:clamp(13px,1.2vw,16px);font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:10px;justify-content:center;padding:12px 24px;background:var(--ink);color:white;border-radius:50px;font-size:15px;font-weight:600;transition:transform .5s,background .5s}
+.pill:hover{transform:translateY(-3px);background:#275261}
+.menu a:hover,footer a:hover,.link:hover{color:#a54120}
+.hero{text-align:center;margin:clamp(26px,4vw,65px) auto 0;position:relative}
+h1,h2,p,dl,dd{margin:0}
+h1{font-size:clamp(34px,5.2vw,76px);letter-spacing:-.035em;font-weight:650;line-height:1.22}
+em{font-style:normal;color:#cf592e;display:inline-block;position:relative}
+.hero p{font:400 clamp(14px,1.4vw,19px)/1.8 "PingFang SC",sans-serif;margin:18px auto 24px;color:#415665}
+.cta{justify-content:center;gap:24px}
+.cta .pill{font-size:clamp(15px,1.35vw,19px);padding:15px 29px}
+.cta .link{font-size:15px;font-weight:600}
+.cta svg{width:20px;height:20px}
+.sun{position:absolute;z-index:-1;top:14%;right:-5%;width:22%;aspect-ratio:1;border-radius:49% 51% 50% 48%;background:radial-gradient(circle at 42% 38%,#ffdc80,#ffa265 72%);transform:rotate(-11deg)}
+.sun svg{width:38%;position:absolute;top:45%;left:16%}
+.land{position:absolute;width:100%;left:0;bottom:-1px;z-index:-1}
+.stage{width:min(65%,790px);margin:clamp(34px,4vw,58px) auto 0;position:relative}
+.screen{padding:1.5%;border-radius:5% / 8%;background:#1b3845;box-shadow:0 16px 32px #8c4f3524,0 3px #53656b}
+.screen img{display:block;width:100%;border-radius:3.7% / 6%}
+.friends{position:absolute;width:41%;bottom:-7%;left:-23%;filter:drop-shadow(0 5px 7px #93551a13)}
+.cloud{position:absolute;width:19%;left:-4%;top:24%;z-index:-1}
+.star{position:absolute;width:5%;right:-14%;top:65%;color:#fffaf1}
+.spark{position:absolute;top:11%;left:-14%;width:5%;color:#cf6836;transform:rotate(13deg)}
+.body{background:var(--cream);padding:3% 7% 0}
+.inner{max-width:1070px;margin:auto}
+.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:clamp(24px,4vw,60px) 0}
+h2{font-size:clamp(25px,3vw,43px);font-weight:650;letter-spacing:-.02em}
+.intro h3,dt{font-size:clamp(17px,1.58vw,22px);margin:12px 0 8px;font-weight:650}
+.intro p,dd{color:var(--muted-ink);line-height:1.8;font-size:clamp(14px,1.26vw,17px)}
+.intro svg{width:64px;height:52px;display:block}
+.night{margin:5% 0 9%;padding:5% 6%;border-radius:32px;color:var(--cream);background:#1b3a47;display:flex;align-items:center;gap:6%}
+.night img{width:24%}
+.night p{color:#e0e9e2;margin:14px 0 22px;line-height:1.75;font-size:clamp(14px,1.3vw,17px)}
+.night a{color:#ffcf9a;font-size:15px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:24px 7%;margin:22px 0 0}
+footer{margin-top:8%;padding-bottom:5%;gap:16px;flex-wrap:wrap;font-size:14px}
+footer .brand{margin-right:auto;font-size:16px}
+@media(max-width:640px){.menu{display:none}nav .pill{padding:10px 16px;font-size:13px}.hero{margin-top:54px}h1{font-size:8.6vw;line-height:1.35}.sun{top:13%;right:-9%;width:24%}.cloud{top:35%;left:-7%}.hero p{font-size:14px;max-width:270px;margin:14px auto 20px}.stage{width:92%;margin-top:36px}.friends{width:42%;left:-10%;bottom:-13%}.sky{padding-bottom:13%}.intro,dl{grid-template-columns:1fr;gap:20px}.intro article{display:grid;grid-template-columns:56px 1fr;column-gap:16px}.intro svg{grid-row:span 2;width:54px}.intro h3{margin-top:0}.night{border-radius:24px;padding:24px;display:block}.night img{float:right;width:32%;margin:0 0 8px 10px}.night h2{font-size:22px;text-wrap:balance;max-width:7em}.body{padding-top:7%}footer .brand{width:100%}footer{padding:20px 0;gap:14px}.cta .pill{padding:13px 20px}.cta{gap:16px}.spark,.star{display:none}}
+
+html{scroll-padding-top:24px}
+body{background:var(--cream)}
+a:focus-visible{outline:3px solid #b24618;outline-offset:5px}
+.download{margin-top:7%;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download img{display:block;width:112px;border-radius:12px}
+.download p{margin:6px 0 12px;color:var(--muted-ink);font-size:15px}
+.download a:not(.qr),dd a{color:#206266;font-weight:600}
+.download a:hover,dd a:hover{color:#a54120}
+.resources{display:flex;flex-wrap:wrap;gap:12px 22px;font-size:15px}
+footer{margin-top:5%}
+@media(max-width:640px){
+ .download{margin-top:40px;gap:16px;flex-wrap:nowrap}
+ .download img{width:80px}
+ .download p,.resources{font-size:13px}
+ .resources{gap:8px 14px}
+ footer{font-size:13px}
 }
-@media(max-width:350px){aside img{width:105px}#apk{padding:10px 18px}small{font-size:12px}}
-@media(max-height:550px) and (min-width:681px){main{padding-top:16px;padding-bottom:105px}article{padding:4px 8px 8px}header img{width:54px}p{margin:6px 0 12px}}
+@media(prefers-reduced-motion:reduce){.pill{transition:none}.pill:hover{transform:none}}
 </style></head><body>
-<nav aria-label="主导航"><a href="./">兔兔星球</a><a href="guide.html">使用教程</a><a href="compare.html">选播放器</a><a href="privacy.html">隐私说明</a><a href="en.html" lang="en">English</a></nav><main>
-<div class="scene" aria-hidden="true">
-<img class="city" src="river_city.webp" alt=""><img class="bridge" src="river_bridge.webp" alt="">
-<img class="track" src="river_track.webp" alt=""><img class="station roof" src="river_roof.webp" alt="">
-<img class="train" src="river_train.webp" alt=""><img class="train tail" src="river_train.webp" alt="">
-<img class="station platform" src="river_platform.webp" alt=""><img class="garden" src="river_garden.webp" alt="">
-</div>
-<article>
-<section>
-<header><img src="story_mark.webp" alt=""><h1>兔兔星球</h1></header>
-<p>家长选好片，孩子看图就能播<br>安卓儿童离线播放器 · 免费无广告</p>
-<a id="apk" href="https://gitee.com/tickfxh/tutu-download/releases/download/v27.0.0/SproutPlay-27.0.0.apk">
-<svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l-.2 14M5 10l6.8 6.7 7-7M2 19l.3 4 19.4-.2.2-4"/></svg>下载安卓版</a>
-<small><span id="version">v27.0.0 · 45.9 MB</span> · Android 8.1 及以上</small>
-<div><a href="guide.html">设置教程</a> · <a id="backup" href="https://github.com/Honva-y/app-updates/releases/download/sprout-play-v27.0.0/SproutPlay-27.0.0.apk">GitHub 备用下载</a></div>
-<details><summary>第一次怎么安装？</summary>
-<ol><li>用安卓手机或平板的浏览器打开本页，点「下载安卓版」。</li><li>打开下载的 APK 文件。核对来源和包名。若系统明确报毒或拦截，请停止安装。</li><li><a href="guide.html#install">查看安装提示与升级说明</a>。</li></ol>
-</details>
+<main>
+<div class="sky" id="top">
+<nav><a class="brand" href="#top"><img src="moon-rabbit.png" alt="">兔兔星球</a><div class="menu"><a href="#features">认识兔兔</a><a href="guide.html">使用教程</a><a href="#faq">家长常问</a></div><a class="pill" id="nav-apk" href="https://gitee.com/tickfxh/tutu-download/releases/download/v27.0.0/SproutPlay-27.0.0.apk">免费下载</a></nav>
+<div class="sun"><svg aria-hidden="true" viewBox="0 0 100 50" fill="none" stroke="#623e31" stroke-width="4" stroke-linecap="round"><path d="M12 12q8 12 16 0m36 0q8 12 16 0M38 27q8 10 16 0"/></svg></div>
+<svg aria-hidden="true" class="cloud" viewBox="0 0 210 90"><path fill="#fff8e8" d="M0 88V32Q28 8 57 34C79-12 145-2 147 53Q194 44 207 88Z"/></svg>
+<div class="hero"><h1>把喜欢的动画片，<br>装进孩子的<em>小影院</em>。</h1><p>你挑好片单，孩子看图选片。<br>没有广告，不用注册，没网也能看。</p>
+<div class="cta"><a class="pill" id="apk" href="https://gitee.com/tickfxh/tutu-download/releases/download/v27.0.0/SproutPlay-27.0.0.apk"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>下载安卓版</a><a class="link" href="#features">先看看怎么用 ↓</a></div></div>
+<svg aria-hidden="true" class="land" viewBox="0 0 1000 210" preserveAspectRatio="none"><path fill="#c1b5da" d="M550 210Q840 0 1000 67V210"/><path fill="#c6d7a4" d="M0 52Q149 25 415 210H0"/><path fill="#fffaef" d="M0 160Q155 109 375 167T777 150Q900 118 1000 150V210H0"/></svg>
+<div class="stage"><div class="screen"><img src="home.webp" alt="兔兔星球的春日高铁片单"></div>
+<img class="friends" src="story_readers.webp" alt="">
+<svg aria-hidden="true" class="spark" viewBox="0 0 40 52"><path fill="currentColor" d="M20 0Q22 24 40 26Q22 29 20 52Q17 29 0 26Q18 23 20 0"/></svg>
+<svg aria-hidden="true" class="star" viewBox="0 0 40 52"><path fill="currentColor" d="M20 0Q22 24 40 26Q22 29 20 52Q17 29 0 26Q18 23 20 0"/></svg></div></div>
+<div class="body"><div class="inner"><section class="intro" id="features">
+<article><svg aria-hidden="true" viewBox="0 0 72 56"><path fill="#f9ad79" d="M3 17Q3 6 12 6h17l8 9h23q8 0 8 9v22q0 7-12 7H14Q3 53 3 42"/><path fill="#ffd296" d="M4 23H68V45Q68 54 57 54H12Q4 54 4 46Z"/><path fill="#1b3a47" d="M30 29v17l15-9Z"/></svg><h3>放好喜欢的片子</h3><p>选好视频文件夹。新加的片子，要你确认后孩子才能看到。</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 72 56"><rect x="6" y="4" rx="14" width="60" height="49" fill="#b5c993"/><circle cx="27" cy="24" r="3" fill="#1b3a47"/><circle cx="45" cy="24" r="3" fill="#1b3a47"/><path d="M29 34q7 9 14 0" stroke="#1b3a47" stroke-width="3" stroke-linecap="round" fill="none"/></svg><h3>让孩子自己挑一集</h3><p>点封面就能播。下次再打开，接着上回看到的地方继续。</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 72 56"><circle cx="36" cy="28" r="26" fill="#c4b6e1"/><path d="M36 12v17l12 6" stroke="#1b3a47" stroke-width="4" stroke-linecap="round" fill="none"/></svg><h3>约好什么时候休息</h3><p>按集数或时长安排一轮。也可以给周末单独设置观看时段。</p></article>
 </section>
-<aside><img src="tutu.png" alt="兔兔星球下载页二维码"><strong>用平板扫码下载</strong><a href="tutu.png" download="兔兔星球.png">保存二维码</a></aside>
-</article>
-</main>
-<div class="read">
-<section class="feature"><div><h2>把闲置平板变成孩子的小影院</h2><p>先把可以离线播放的动画片放到手机或平板里。家长挑好并上架，孩子点封面就能看。没有广告、短视频推荐流或账号登录，也不内置片源。</p><a href="guide.html">从一个文件夹开始 →</a></div><img loading="lazy" src="home.webp" alt="春日高铁主题的儿童首页，六张动画片示例封面"></section>
-<section class="feature"><div><h2>说好看两集，就看两集</h2><p>给本轮设集数，给全天设上限。工作日和周末可以分开安排。还可选开距离保护，孩子靠得太近时暂停播放。</p><a href="guide.html#limits">查看观看规则 →</a></div><img loading="lazy" src="limits.webp" alt="家长设置里的本轮集数、观看时段和距离保护"></section>
-<section class="feature"><div><h2>一台平板，各看各的</h2><p>为每个孩子建立独立片单。打开最近 7 天或 30 天的报告，看看每天看了多久，喜欢哪些系列。记录保存在本机。</p><a href="privacy.html">了解相机与数据使用 →</a></div><img loading="lazy" src="report.webp" alt="观看报告示例，展示每日使用时长"></section>
-<section class="faq" aria-labelledby="questions">
-  <h2 id="questions">家长常问</h2>
-  <dl>
-    <div>
-      <dt>出门没网，孩子还能看吗？</dt>
-      <dd>可以。出发前把视频存到平板里，开飞行模式试播一集就好。推荐用 MP4 文件，视频平台的加密缓存无法直接播放。</dd>
-    </div>
-    <div>
-      <dt>孩子能切到其他应用吗？</dt>
-      <dd>可以。播放锁只能减少误触。想让孩子留在播放器里，可以试试平板自带的应用固定或儿童模式。</dd>
-    </div>
-    <div>
-      <dt>兔兔星球、Kodi 和 VLC 怎么选？</dt>
-      <dd>想让孩子在你选好的片单里自己挑，可以用兔兔星球。整理家庭影音库可以试试 Kodi，播放多种格式的文件可以试试 VLC。<a href="compare.html">看看具体区别</a></dd>
-    </div>
-    <div>
-      <dt>安装时看到风险提示怎么办？</dt>
-      <dd>系统询问是否允许浏览器安装时，先核对下载来源。如果提示有病毒、恶意软件或禁止安装，请停止安装。<a href="guide.html#install">查看核对步骤</a></dd>
-    </div>
-  </dl>
+<section class="night"><img src="story_sleep.webp" alt=""><div><h2>看完这一集，就歇一歇。</h2><p>默认不连播。到了休息时间，小兔会陪孩子一起等下一轮。</p><a href="guide.html#limits">了解观看限制 →</a></div></section>
+<section id="faq" aria-labelledby="questions"><h2 id="questions">家长常问</h2><dl><div><dt>没有网络也能看吗？</dt><dd>可以，出门前把视频存到平板就好。推荐使用本地 MP4 文件。</dd></div><div><dt>动画片从哪里来？</dt><dd>兔兔星球不自带片源。你可以添加自己的视频，平台的加密缓存无法直接播放。</dd></div><div><dt>需要打开相机吗？</dt><dd>平时看视频不用。只有开启距离保护或校准时才需要前置相机。</dd></div><div><dt>家里两个孩子怎么办？</dt><dd>给每个孩子建一个档案，分开保存片单、进度和观看时间。</dd></div><div><dt>能锁住整台平板吗？</dt><dd>播放锁可以减少误触。想让孩子留在应用里，可以使用系统的应用固定或儿童模式。</dd></div>
+<div><dt>安装时提示风险怎么办？</dt><dd>请先核对下载来源。若系统提示病毒或恶意软件，请停止安装。<a href="guide.html#install">查看核对步骤</a></dd></div></dl></section>
+<section class="download" aria-label="其他下载方式">
+<a class="qr" href="tutu.png" download="兔兔星球.png"><img src="tutu.png" loading="lazy" alt="保存安卓下载二维码"></a>
+<div><strong>用手机或平板扫码下载</strong>
+<p><span id="version">v27.0.0 · 45.9 MB</span> · Android 8.1 及以上</p>
+<div class="resources"><a id="backup" href="https://github.com/Honva-y/app-updates/releases/download/sprout-play-v27.0.0/SproutPlay-27.0.0.apk">GitHub 备用下载</a><a href="guide.html">使用教程</a><a href="compare.html">播放器对比</a></div></div>
 </section>
-</div>
-<footer class="home-footer">
-  <a href="#apk">下载安卓版</a>
-  <a href="guide.html#install">安装与更新</a>
-  <a href="privacy.html">隐私说明</a>
-  <a href="https://github.com/Honva-y/app-updates/issues">公开反馈</a>
-  <small>反馈时请勿附上孩子的个人信息</small>
-</footer>
+<footer><a class="brand" href="#top"><img src="moon-rabbit.png" alt="">兔兔星球</a><a href="guide.html#install">安装与更新</a><a href="privacy.html">隐私说明</a><a href="https://github.com/Honva-y/app-updates/issues" title="请勿公开个人信息">公开反馈</a><a href="en.html">English</a></footer>
+</div></div></main>
 <script>
 (async()=>{
  const data = str => Uint8Array.from(atob(str), c=>c.charCodeAt(0));
@@ -124,6 +129,7 @@ aside a{font-size:14px;display:inline-block;padding:6px}
  const {version,bytes}=await check('https://gitee.com/api/v5/repos/tickfxh/tutu-download/contents/latest.json',true)
    .catch(()=>check('https://raw.githubusercontent.com/Honva-y/app-updates/main/SproutPlay/latest.json',false));
  document.getElementById('apk').href='https://gitee.com/tickfxh/tutu-download/releases/download/v'+version+'/SproutPlay-'+version+'.apk';
+ document.getElementById('nav-apk').href=document.getElementById('apk').href;
  document.getElementById('backup').href='https://github.com/Honva-y/app-updates/releases/download/sprout-play-v'+version+'/SproutPlay-'+version+'.apk';
  document.getElementById('version').textContent='v'+version+' · '+(bytes/1048576).toFixed(1)+' MB';
 })().catch(()=>document.getElementById('version').append(' · 未能检查新版'));
