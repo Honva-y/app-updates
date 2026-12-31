@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+  <title>KeyGo</title>
+  <sparkle:bundleIdentifier>local.keygo.launcher</sparkle:bundleIdentifier>
+  <item>
+    <title>KeyGo 0.2.2</title>
+    <pubDate>Thu, 31 Dec 2026 02:27:04 GMT</pubDate>
+    <sparkle:version>4</sparkle:version>
+    <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+    <description sparkle:format="plain-text">KeyGo 0.2.2 · 新增应用资源占用明细和在线更新。改用固定的 Honva Developer ID 自签名证书。首次切换后，系统可能要求重新授权。安装包未经 Apple 公证。 从 0.2.0 升级请先手动安装本次通用版。</description>
+    <enclosure url="https://github.com/Honva-y/app-updates/releases/download/keygo-v0.2.2/KeyGo-0.2.2.zip" length="1945254" type="application/octet-stream" sparkle:edSignature="L/R32pL6TZzx0IMMVuR+fN+aVXfixeeH6K3CPadkawe2elduOz8b8I+CrTWT5JzaW7Vdn0XTfFDoZW5DE00HAQ=="></enclosure>
+  </item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: OC9DKHZ9BXe9C0sGzcSHG+dYpazJsP2EUcYdR9hPbWiB+Ntg56eUAiddF8LHiZUgUCb+kjgPIjHIxGmebiP4Bw==
+length: 1377
+-->
